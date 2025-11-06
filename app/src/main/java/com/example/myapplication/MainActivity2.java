@@ -22,9 +22,9 @@ public class MainActivity2 extends AppCompatActivity {
         binding.btnGuardar.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                String id = binding.etId.getText().toString();
-                String nombre = binding.etNombre.getText().toString();
-                String apellido = binding.etApellido.getText().toString();
+                String id = binding.txtid.getText().toString();
+                String nombre = binding.txtnombre.getText().toString();
+                String apellido = binding.txtapellido.getText().toString();
                 Toast.makeText(MainActivity2.this, "Guardando: " + nombre, Toast.LENGTH_SHORT).show();
                 // Aquí va tu lógica para guardar los datos
             }
@@ -41,7 +41,7 @@ public class MainActivity2 extends AppCompatActivity {
         binding.btnBuscar.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                String id = binding.etId.getText().toString();
+                String id = binding.txtid.getText().toString();
                 Toast.makeText(MainActivity2.this, "Buscando ID: " + id, Toast.LENGTH_SHORT).show();
                 // Aquí va tu lógica para buscar
             }
@@ -50,7 +50,7 @@ public class MainActivity2 extends AppCompatActivity {
         binding.btnEliminar.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                String id = binding.etId.getText().toString();
+                String id = binding.txtid.getText().toString();
                 Toast.makeText(MainActivity2.this, "Eliminando ID: " + id, Toast.LENGTH_SHORT).show();
                 // Aquí va tu lógica para eliminar
             }
