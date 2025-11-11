@@ -21,10 +21,8 @@ public class MainActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        // Usamos el layout del formulario que hemos creado
         setContentView(R.layout.activity_main2);
 
-        // Asociamos las variables con los elementos del layout
         txtid = findViewById(R.id.txtid);
         txtnombre = findViewById(R.id.txtnombre);
         txtapellido = findViewById(R.id.txtapellido);
